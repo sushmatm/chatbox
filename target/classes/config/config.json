@@ -1,0 +1,19 @@
+{
+	"qa": {
+	    "url": "https://www.saucedemo.com",
+	    "db": {
+	      "host": "localhost",
+	      "port": "3306",
+	      "schema": "saucedb",
+	      "user": "root"
+	    }
+  },
+
+  "prod": {
+    "url": "https://www.saucedemo.com",
+    "db": {
+      "host": "prod-db-server",
+      "user": "produser"
+    }
+  }
+}
